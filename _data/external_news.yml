@@ -7,7 +7,43 @@
 # not verify, and does not endorse -- the News page renders them
 # with that disclaimer attached. See README.md for how to change the
 # keyword list, the schedule, or turn this off entirely.
-# Last fetched: 2026-11-28 19:24 UTC
+# Last fetched: 2026-11-29 19:46 UTC
+
+- title: "Winfield, KS Chase Ends in Arrest After Shots Fired at Police - Hoodline"
+  url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXRyVXRKYWUxWHE5SmMyRDdMM1UyN3AzNnZoa2RManVTaXBaT3lwaUtTbmpUTFdMTzR6VWtfa3IxRTROeXZHd093ZXFaNE9SLXp3eGNqN1VCLThjRjV3ZkkxVkp6T3J6eE1wbHBWZ3BhOXBiZy1IZzNEdjVYS1pEWlZlWEZwRTU2R2pHS05ULU44RENsaV9CbFJOSTJONjExVERmX1R1VTU1b2Q2?oc=5"
+  source: "Hoodline"
+  published: "2026-11-29"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Man dead after crash with semi in western Kansas: KHP - KAKE"
+  url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmtGb0UyTDNQUFF4X2Jva29mdzVFMndiTDk5XzBvTDRSX3o4QUhsbUhRcnRnT0M5cXQ1VDdYeXVpQXB4SkdLS1pMREU5cjFrOHlYMjBxejk1Xy1oa0ZmZksxQUhPYllfOVE5WU95WnNoajRVVDBudnJpc3JMR0dIcGszSHlXLUY4aVNSWGNvaUtKdVp5dDJwWWhuRmVNenZGWm1iVEVXODlleU9wXzh6SGp2OUk3UU1GdGVjNVc3X1JuRlN0Q3dZ?oc=5"
+  source: "KAKE"
+  published: "2026-11-28"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Police: Man shot toward officers, bystanders during stolen vehicle chase in Cowley County - KWCH"
+  url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVdTY2RVLVpWcFUzY21MckphQUkxUzNvNkhGM0RWY0pWSjRrR3dLOTBNUW4ycTBmWWpUZXpMWHZ2RE80UlFBSUxCSExDaHQ4U19UcWdiTXdNLUZ3SExIaXZpUDFLdHNxUm5uckJpU2hUS1VMbnV2UURsMml1ak9xb0Zza0lNSEJEQmppOG1OMWhROXctZlBURVhQbzjSAbABQVVfeXFMTU8xMVVveUMwZndjSjZvQ2FEVE0yNjZlZlNSMmlDS0lQUi1fQ1lsdklnTUxpSldrUmU0Yl9YZk5GclRLbWNpM2h0QkJ5UWlSWkZUeVR4SVNYQnBodmQ5ckh4Z1p1cUtBX2plZF9jSTdrR3VGNE9raFpRT2FmN0RQMzJyVU9ISENOYzVBczgyRkNxa0ZTMWd6aGpZRUZVcnhTRkVtaktzdWQ5djhqRDBlb0Q?oc=5"
+  source: "KWCH"
+  published: "2026-11-28"
+  matched_keyword: "Kansas police department"
+
+- title: "Police officer shoots suspect during foot chase after KC-area traffic stop - Kansas City Star"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DaVV3U3Z0T2RLOXpHeExmaDV5MG4wSE5lMVBXbGNQUlRKd213WXFBMTRpWGpPNVpSd1RpNVZsdFJVLU1uN2M0QkxlLV9vVFI0ajdxRXF1UHVydGNqNUFtTDdGa0VVSzlzMkk3ZXptUEVZaXPSAXNBVV95cUxNUDd2RDNXampjV0M3UzVISkNvR3FGRzZKa3pnUE01MzlUTFdhZUQtZW4xb0lFUldGTXlfSjI0c0l4Sl9zTExrUUtFUDhXVld1RER3YVhjXzFRTGtObE96UVZVY2NmdXlHektqc0x5dVBsUGlF?oc=5"
+  source: "Kansas City Star"
+  published: "2026-11-28"
+  matched_keyword: "Kansas police department"
+
+- title: "Kansas man killed after car rear-ends a semi - Hays Post"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kemI1TW5uQ3RTRTJNVTFKdG1NTVpIMVR2SFN4Y1dWWFg0Q3VYX0NHVzZ0ZzNBa0pkRVRURWJUTlFPSjIwR2Y2bWttUU83VmZMWi1tWTAzVEJLUzNvWXNMNERkaEh2a0h1UEdFWFlncTk?oc=5"
+  source: "Hays Post"
+  published: "2026-11-28"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Prison: Kansas man kidnapped, killed his sister - Salina Post"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE02N1pyVUM3dmktMXRWZUJQRVl0eVpiRmJaQVRjM2lQWkNrUFR5MHpxSWFUdm5vcEttcTcyb2R4LVZxYWFhTlFxcHphR1NucEJ2Q2RYR29fNER2dHdyVklnOTV2T2tieDMzVXRBbUx0TFFabVE?oc=5"
+  source: "Salina Post"
+  published: "2026-11-28"
+  matched_keyword: "Kansas law enforcement"
 
 - title: "Shots fired at police during chase in Cowley County - KAKE"
   url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0hLZnY1QjdsSmxwd25iQUJrSjF5TG1zT3lyWEQwdEFGNnBuZ2pEaUFGSVgxZ1FFOUhBaW1iOEM4RndNamFnc3Z5RUhmMVNMYkRwZkh5Q1JobjNNMXF5c29PSXJpeEF3RUJMVVRTVEJ3ZXlMM3NaNHhkbzRhRUdPRTZvVDZiRjJBVFpoZm9HVU91OHZwYUR4NlNVdkpMdG1IVHlrRG1DTjJzTkxuQlc5dVRaR21iSUM1eldZVjYwUUY1VnNjeEE?oc=5"
@@ -20,12 +56,6 @@
   source: "FOX4KC.com"
   published: "2026-11-28"
   matched_keyword: "Kansas sheriff"
-
-- title: "Kansas man killed after car rear-ends a semi - Hays Post"
-  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kemI1TW5uQ3RTRTJNVTFKdG1NTVpIMVR2SFN4Y1dWWFg0Q3VYX0NHVzZ0ZzNBa0pkRVRURWJUTlFPSjIwR2Y2bWttUU83VmZMWi1tWTAzVEJLUzNvWXNMNERkaEh2a0h1UEdFWFlncTk?oc=5"
-  source: "Hays Post"
-  published: "2026-11-28"
-  matched_keyword: "Kansas highway patrol"
 
 - title: "KBI: Statewide Silver Alert for missing Kansas woman - JC Post"
   url: "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VNDlQQzlEbURiNWE5bnZad0NMWFVQVnI4NzQ5VUVic2xRSUllU1REU3hsUFM5YnlOMm5oVG9uUzRfOFVDaXRqM3ZYSXBUaXZBRkxrZ2tlaVQ1UU00VEtlQTJYRUxpeFZ4bTVvek5B?oc=5"
@@ -45,21 +75,9 @@
   published: "2026-11-28"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Suspects in custody following chase in Kingman County - KSN.com"
+- title: "Suspects in custody following chase in Kingman County - KSN-TV"
   url: "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQzVNWU44Yzdma1Nyckc3d2pXZDcydEJxQmRZTFNDN1pYRGlKUXFYenJzT3cyYzZXU3dKbTVXWUs0aUlRanJHX2NUY29tcjQyN084MTVPdFFyYmtzZm5tWVZuZmp2cFEweE5MVzF6MNIBdEFVX3lxTFB0bVFxb1dFWFYyakFhclZrRGpqMExhOFZvaHdGU3NiZG5zWG5WeWlMOHZLNWViY3pvNmRjRFVJejRnTG84eVV0cWRuemdwYmNuX0lDODNNT1l2Q2dCR1o0aDFzQWNrdFFVdlQ1WU9lMnhZTk9r?oc=5"
-  source: "KSN.com"
-  published: "2026-11-27"
-  matched_keyword: "Kansas highway patrol"
-
-- title: "Sheriff reveals county’s first triple murder crime scene is his former home - KWCH"
-  url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjAtMHpkTHBhUWk4dkZKUGtxc2MyYklOaGNnNnhOeUdCNC1lems5WHJKck5aYlBiWHczRDQ5cXU5Q2diUGg3anpvbTZUNl9yTWkyT2s4bUx5OVBXaWNDOU5zdWw5UmhvbjRwcUtqSEV3TmExTE13VGxnX1RFb2NvY0pDLTBuTXNhX0dpaGVKdEpWZVRDRzQzQkp0UTcwSTZGdkdNclFuMXREb3PSAb8BQVVfeXFMTm9NWDVjTWs0SlNJWnJBcU9wU1pOQktFZ2hmR3ZXSlJ2ZzlueDVERWpkeUR1U3JYakJobXE2WUd4YnYxVS1jb0RISTRRSGVQNkd2VzFOMGxYT0lPM1pPbXhxRGs2Sm1ESXVVRVpEcGdzcHd2MGNSRlpLdXdneWY3aXJBSWcxTjl5QUtPbkxUZGhmTEI4NWdRcENOcGpYQWJEMmI0U1ZFR1d0OWFJNE9SV0w1emx5SWlkM2xXOS14bUk?oc=5"
-  source: "KWCH"
-  published: "2026-11-27"
-  matched_keyword: "Kansas sheriff"
-
-- title: "KC man injured after colliding with semi during Thanksgiving police chase - Kansas City Star"
-  url: "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzLVd3bkZqcXlzMldad3ppZV9NVndERzNSRG9qeWZET3kxRm5XTG9jaGxnbFladVdoTDhsb3FyR2hVcURIQXBHSjBYcXJZdDl0eWNmOFhvUTJiUGdRaC1mOEtXc3VkaUdLN2Vv0gFrQVVfeXFMT3RJWGM3elZwdExXQjdmRW8zVUoyRUhBVXZYRWQ2bWJoWUNXazVacFBpdnRUdlJ4UHhRbTBnVnJqUHRxcnVZcklhSXZlekRrc1plSGNnV2hHYW93cWJQNlpDanlFamhqSWdNOFk?oc=5"
-  source: "Kansas City Star"
+  source: "KSN-TV"
   published: "2026-11-27"
   matched_keyword: "Kansas highway patrol"
 
@@ -69,15 +87,9 @@
   published: "2026-11-27"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Sheriff: $33,000 burglary from Kansas county fire truck - NewsBreak: Local News & Alerts"
-  url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlhlMUoyVjJYZk8xbXl5OGJrdWtuODVhVGwxRHpaQkl5X01UaEh6cFp0WHNtN1A3cVduUGRMVERNQWpXYjJjRUpSclE5cHJhaWFUTmpwMG1FZjZNd3ZZRHJQWUpHUDhIaDlOQlluUmQxOV8tU00xQU1ScTlsVDRfWllvOUItS05LbGM5cXJYX0ZMR2czRXVqMWNOWGVSNHZIRVkxNjBEUjJDLTc5Z21adFNn?oc=5"
-  source: "NewsBreak: Local News & Alerts"
-  published: "2026-11-27"
-  matched_keyword: "Kansas sheriff"
-
-- title: "Sheriff: $33,000 burglary from Kansas county fire truck - Salina Post"
-  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHX1p6UHhjRVZUSHFONmxzM09KQVptcTdTQTNkd3psTU5VZW5vZVFlc2p3akRfT0tUWklOZUVnSTBoZ0liLWZJUHozNGtYNllHSk9hdThuSDdpWkRGUEZyR3F5ZlUtQXJzYmFVcTJMOWswc00?oc=5"
-  source: "Salina Post"
+- title: "Sheriff: $33,000 burglary from Kansas county fire truck - Hays Post"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE15WHVwMWZuV2h3Q2l0WC1IT09IbEswSWc0X0dGbkowRmlfRGVtUnZSc2xNOFJ4aVlVckpfbC15UEQtald2cXF1SWZ4N0ZUZEw5a3dvV3hvS29KSFpDcWJsNGdKWVBYVDA1Ym9pa3hrYUY?oc=5"
+  source: "Hays Post"
   published: "2026-11-27"
   matched_keyword: "Kansas sheriff"
 
@@ -85,7 +97,7 @@
   url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnFLN1NsSVF0MldlS1VPamV5U3FBc1cwWjZMa1ZvTXBZb01vUUl1cHFFQjFTZWJ5a01ZeEY0ZkdJcmRhNC14anpDa1N2RERvV0RkeW9RUkxmcjJlUHZHOWNLY3V2Sm5lZDRGMktVdmhiZWVWX1pxQTRfSzZ4Z1U4VGNMbEEwQlE4OFJQME5NY2hkelJfRDJkMQ?oc=5"
   source: "KMBC"
   published: "2026-11-27"
-  matched_keyword: "Kansas law enforcement"
+  matched_keyword: "Kansas highway patrol"
 
 - title: "KC man hurt after crashing into semi during police chase on Thanksgiving night - FOX4KC.com"
   url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVlLLWF1OTRMQ2wxUGIxWXlGdHgwWWh3Z1dBaTZCZzRoYk1VYWNyR0VzY1h5THhIOXBzQlNIay00YU90ajY3eGhKNHFKLVdkbjIxR2xfVFVQc3N0d0tBS2FBRWwzSXU2Rkg1Z21yMnZfcjRHbVdvaUZHV04zLTBrX0FzbmRvMTE4cDRjeXV6NU1OTWFiNHExX1FHVkRRUWxWSjAxR3Vn0gGrAUFVX3lxTE11clN0WDlpakZlVzJ1Y1E3LUdNRGtqXzZJbDltcFdDUkU3YzFQTk50M01hakU0V0l0MTdlYmMwUWpnZGVrUjJqNTNCWm5MbXYwdzZaQlA3MUs5ajBQWW42LWRBaTYxbENQb205Ql9UNGZHQk5kTjdvR2FCdERvbEtlOVUxU2Y3MnIxaXpValJJYUgxLWpvbjFFWWxUWmI2S0RQSGVCOFpvUmNsTQ?oc=5"
@@ -111,15 +123,33 @@
   published: "2026-11-27"
   matched_keyword: "Kansas police department"
 
-- title: "1 killed, 6 others shot during pajama party early on Thanksgiving, sheriff says - KWCH"
-  url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTdwemEyMTVacnFtQ3hVdDZ2NHRDRk15MGZ5NW9QNDFPRng1RWVsYl9nSjNyXzlVdEhlWWVFbVdwcEYwWlVxbXB1MEZvMmhkQXN3QURpNnVHNVRCSGtqZC1qc0tWTGxvWHNMR2VyclNsWkxRaEF1R0ZrYUJqWmNXVGEzM2FzMzEtVkRjV1pfb1dINDh4ZS14M1dzZmFXQnVSY05TeVlCckpFRVcyRm1ibUlBYw?oc=5"
+- title: "Sheriff reveals county’s first triple murder crime scene is his former home - KWCH"
+  url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjAtMHpkTHBhUWk4dkZKUGtxc2MyYklOaGNnNnhOeUdCNC1lems5WHJKck5aYlBiWHczRDQ5cXU5Q2diUGg3anpvbTZUNl9yTWkyT2s4bUx5OVBXaWNDOU5zdWw5UmhvbjRwcUtqSEV3TmExTE13VGxnX1RFb2NvY0pDLTBuTXNhX0dpaGVKdEpWZVRDRzQzQkp0UTcwSTZGdkdNclFuMXREb3PSAb8BQVVfeXFMTm9NWDVjTWs0SlNJWnJBcU9wU1pOQktFZ2hmR3ZXSlJ2ZzlueDVERWpkeUR1U3JYakJobXE2WUd4YnYxVS1jb0RISTRRSGVQNkd2VzFOMGxYT0lPM1pPbXhxRGs2Sm1ESXVVRVpEcGdzcHd2MGNSRlpLdXdneWY3aXJBSWcxTjl5QUtPbkxUZGhmTEI4NWdRcENOcGpYQWJEMmI0U1ZFR1d0OWFJNE9SV0w1emx5SWlkM2xXOS14bUk?oc=5"
   source: "KWCH"
   published: "2026-11-27"
   matched_keyword: "Kansas sheriff"
 
-- title: "Sheriff: $33,000 burglary from Kansas county fire truck - Hays Post"
-  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE15WHVwMWZuV2h3Q2l0WC1IT09IbEswSWc0X0dGbkowRmlfRGVtUnZSc2xNOFJ4aVlVckpfbC15UEQtald2cXF1SWZ4N0ZUZEw5a3dvV3hvS29KSFpDcWJsNGdKWVBYVDA1Ym9pa3hrYUY?oc=5"
-  source: "Hays Post"
+- title: "KC man injured after colliding with semi during Thanksgiving police chase - Kansas City Star"
+  url: "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzLVd3bkZqcXlzMldad3ppZV9NVndERzNSRG9qeWZET3kxRm5XTG9jaGxnbFladVdoTDhsb3FyR2hVcURIQXBHSjBYcXJZdDl0eWNmOFhvUTJiUGdRaC1mOEtXc3VkaUdLN2Vv0gFrQVVfeXFMT3RJWGM3elZwdExXQjdmRW8zVUoyRUhBVXZYRWQ2bWJoWUNXazVacFBpdnRUdlJ4UHhRbTBnVnJqUHRxcnVZcklhSXZlekRrc1plSGNnV2hHYW93cWJQNlpDanlFamhqSWdNOFk?oc=5"
+  source: "Kansas City Star"
+  published: "2026-11-27"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Sheriff: $33,000 burglary from Kansas county fire truck - NewsBreak: Local News & Alerts"
+  url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlhlMUoyVjJYZk8xbXl5OGJrdWtuODVhVGwxRHpaQkl5X01UaEh6cFp0WHNtN1A3cVduUGRMVERNQWpXYjJjRUpSclE5cHJhaWFUTmpwMG1FZjZNd3ZZRHJQWUpHUDhIaDlOQlluUmQxOV8tU00xQU1ScTlsVDRfWllvOUItS05LbGM5cXJYX0ZMR2czRXVqMWNOWGVSNHZIRVkxNjBEUjJDLTc5Z21adFNn?oc=5"
+  source: "NewsBreak: Local News & Alerts"
+  published: "2026-11-27"
+  matched_keyword: "Kansas sheriff"
+
+- title: "Sheriff: $33,000 burglary from Kansas county fire truck - Salina Post"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHX1p6UHhjRVZUSHFONmxzM09KQVptcTdTQTNkd3psTU5VZW5vZVFlc2p3akRfT0tUWklOZUVnSTBoZ0liLWZJUHozNGtYNllHSk9hdThuSDdpWkRGUEZyR3F5ZlUtQXJzYmFVcTJMOWswc00?oc=5"
+  source: "Salina Post"
+  published: "2026-11-27"
+  matched_keyword: "Kansas sheriff"
+
+- title: "1 killed, 6 others shot during pajama party early on Thanksgiving, sheriff says - KWCH"
+  url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTdwemEyMTVacnFtQ3hVdDZ2NHRDRk15MGZ5NW9QNDFPRng1RWVsYl9nSjNyXzlVdEhlWWVFbVdwcEYwWlVxbXB1MEZvMmhkQXN3QURpNnVHNVRCSGtqZC1qc0tWTGxvWHNMR2VyclNsWkxRaEF1R0ZrYUJqWmNXVGEzM2FzMzEtVkRjV1pfb1dINDh4ZS14M1dzZmFXQnVSY05TeVlCckpFRVcyRm1ibUlBYw?oc=5"
+  source: "KWCH"
   published: "2026-11-27"
   matched_keyword: "Kansas sheriff"
 
@@ -128,6 +158,18 @@
   source: "Kansas City Star"
   published: "2026-11-26"
   matched_keyword: "Kansas police department"
+
+- title: "Man killed, 5 hurt in crash at Kansas highway intersection - KAKE"
+  url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWVyRUtTQzhUWW1wYTZQMlVxamh0QUpKOGpEYy11ZHFCWEk3SFFoaDBtTkVuSFFZWGlHcjZDck1iNVNtMDc3WWRscGYwNkd5ZGl4empBRW4ySUM0dWlMT3dSM2MtYll0ZkluSmc1cFE1SEhGY0lmSkFGLXVmY0J1UWp5d19CU0MyYV9sazl0enNYUGoweW93QnJHZkRUYkhVbzZFaVE2RktKSmpyb25aYWluQTE0SWUwQ3FnZHZuVnFqSXkwUnZBV3VFWTdnUQ?oc=5"
+  source: "KAKE"
+  published: "2026-11-26"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Kansas increases enforcement for Thanksgiving Eve, known as ‘Blackout Wednesday’ - KAKE"
+  url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZlZsaFVRSEs1VWRGMXkxYjV4Z3BDNkFLUkFYWU9xdjVYeEJuY0tETkNyLVdUSVJmYVNfdlAwRjdBUmxZTVE0c211M1lUendpdXJHWnRUWW9tVk5oUlF4YmpFSmJRU1FFdnRoWktPU0FkMDczNHAzZ3ZWXzI0Nk9GekxsLVdETVFzWWhtcFRmTnlWeTZDTDhYTFFORm4xRnY1MG84WDB5bUVwWm1pSmFBYl9jb2FIVlFIeE80MUNyelRUYVJDdXZtMUtTTEVnSFpBZzF6UnBISHl2SFJwVVE5SDNlWm9kX1NY?oc=5"
+  source: "KAKE"
+  published: "2026-11-26"
+  matched_keyword: "Kansas law enforcement"
 
 - title: "Federal judge sets hearing on Fort Hood gunman's request to halt execution - KEYE"
   url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2o5Zjd3YXhuT0J6a1hvVE5rMFRtZWtlN2hScTUwZzFDcXZZTUlXY3pVOW5aeF9kTlAzUHh5NFJpZTBKSDZuVG1ER1hiVWxaVHVsdXpsVlk1SjVwZzFtQjN6WVBOazBvZEFSR0FGOTRteTZvMktOdXhDSG9DeVpUUjJDU0VybE5waWlTZDRvTkxUQUF1Njd4Ulo4OEJHRnV1RzZRYXJLMDA1Zw?oc=5"
@@ -152,18 +194,6 @@
   source: "KOAM News Now"
   published: "2026-11-26"
   matched_keyword: "Kansas sheriff"
-
-- title: "Man killed, 5 hurt in crash at Kansas highway intersection - KAKE"
-  url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWVyRUtTQzhUWW1wYTZQMlVxamh0QUpKOGpEYy11ZHFCWEk3SFFoaDBtTkVuSFFZWGlHcjZDck1iNVNtMDc3WWRscGYwNkd5ZGl4empBRW4ySUM0dWlMT3dSM2MtYll0ZkluSmc1cFE1SEhGY0lmSkFGLXVmY0J1UWp5d19CU0MyYV9sazl0enNYUGoweW93QnJHZkRUYkhVbzZFaVE2RktKSmpyb25aYWluQTE0SWUwQ3FnZHZuVnFqSXkwUnZBV3VFWTdnUQ?oc=5"
-  source: "KAKE"
-  published: "2026-11-26"
-  matched_keyword: "Kansas highway patrol"
-
-- title: "Kansas increases enforcement for Thanksgiving Eve, known as ‘Blackout Wednesday’ - KAKE"
-  url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZlZsaFVRSEs1VWRGMXkxYjV4Z3BDNkFLUkFYWU9xdjVYeEJuY0tETkNyLVdUSVJmYVNfdlAwRjdBUmxZTVE0c211M1lUendpdXJHWnRUWW9tVk5oUlF4YmpFSmJRU1FFdnRoWktPU0FkMDczNHAzZ3ZWXzI0Nk9GekxsLVdETVFzWWhtcFRmTnlWeTZDTDhYTFFORm4xRnY1MG84WDB5bUVwWm1pSmFBYl9jb2FIVlFIeE80MUNyelRUYVJDdXZtMUtTTEVnSFpBZzF6UnBISHl2SFJwVVE5SDNlWm9kX1NY?oc=5"
-  source: "KAKE"
-  published: "2026-11-26"
-  matched_keyword: "Kansas law enforcement"
 
 - title: "Mo. Officer Killed as Police Come Under Fire During Assault Call - Officer"
   url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcG04ekJRcXF2aFV6WTdWcFh6SVRobkp4VE03Slk1WDRuQk5vcXhIZEM2VjhZVFN3YTFsTi11TDZIRjZ3Y3c4ZVNEdTdkWEh6bHhwY1JjbjQ5djA3NHAzY3JoNUJFWlNSTzRkYV9iZ00tWnVsUmpQSjZieHVBaEFSNlR4VU9lbl90Y2M4b3h0c1VBZnhJQ0Jaa000dWppQ012Nk5hSjhVMldGd2hkMnZoU1BudnNNUW5GYmVlOWtUWVZPalZKSUVTYWFVYkE0VkhPcGgwWk5hcnJSc252Z082Y3h6VQ?oc=5"
@@ -201,17 +231,11 @@
   published: "2026-11-25"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Police ID officer killed in line of duty in Kansas City suburb - Salina Post"
-  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yVnlpTDZzOG5XbFZTcDNIbFBkcWx3dmUxYlJXUUZpRGVJWkNkRlJmdk9EY2FRMG1uNmpjYUVyQU1uQW9uMGM0alFwazE2RFVjNHpzM2ltcDZOU2R3X2pFMHNmX3BMMXE3aGNBTkxqby0zc3c?oc=5"
-  source: "Salina Post"
+- title: "Police ID officer killed in line of duty in Kansas City suburb - Hays Post"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NckQzaUFic0tURzBReTVsQmxXVWlPQ2xRa1d5bGNQajFzWk5hejNwQlllM3VWSWhlOFlEZzRISkc1UnNoMGFYOEJTazNBSjRNbXBTTmtMRHlqZTVSX25lXzM3aExpdDhycVZWRF9RUTk?oc=5"
+  source: "Hays Post"
   published: "2026-11-25"
   matched_keyword: "Kansas law enforcement"
-
-- title: "Police identify 17-year-old as suspected shooter in Raytown officer’s death - FOX4KC.com"
-  url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelF2Y0hSUThNWnRhc1RXVGtPbVJBSFZPdDBUTW5iT1BfYlpERDdQRkVGZ2NTWkVRTG1rdmNrdGJKdFF6NVlFcnBiQmZlU0hQTEgtR0ZPNlF0UVFsc29tOXduMi0za1Fram1fVmd1UE9Oek90TXdHTWY3eElmdlJiTHhEbjRQWks0TE9fc2dWaWJFNExmTlJMTHNjc05iY0FL0gGmAUFVX3lxTFBoU0dmRmE1MzEtbDdGSGx2RjF5clZoZTNfV0pLN0V3T2dMTlJha3RacXBwYTZESjBzTS1kUl9rZTIzQ21lRzBtT3g2QzZwaXNRUEdQUUxyQkhZMEFXeW9rREdUSDlEOGlMT01QblpLbDhrRFE2b3J1UmJIWHRGSXJQd21jZWozLW5YMjY4NlZ6OGI4X2tIQmhSY2ZlZW5fMnlpY2swcGc?oc=5"
-  source: "FOX4KC.com"
-  published: "2026-11-25"
-  matched_keyword: "Kansas police department"
 
 - title: "Police identify teen in killing of Raytown Corporal Joshua Kerr - KCTV"
   url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRno4V0IzcVlYSmdmNVZhQTVKVWFkMzNzOW0waVlwOGllNUZuY3ZXaHpsQjBKckpLd2s1QmVIRFlZdXZMUnN4TG9uZkRMOWFFRV9FYWYyRktyYjNkazdqMWItZ1lzbnhRUnNmX1hjT1FRN0M2cWVfQlJ4WGxoMmh6d1B2ODNFYXZFRWxxbHVndE9NWDFtcnc?oc=5"
@@ -219,9 +243,9 @@
   published: "2026-11-25"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Sheriff: Significant damage after fire at rural Kansas home - NewsBreak: Local News & Alerts"
-  url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPck04NW9MaXA1N3Q4Q0pvcnFVeGdTRHNvQkFGTnJfcERTc0ZTRHJIcmVhUmd1cGVoOXQ5MmRlVXlLU2xPWUh6LWNVYXpHR20yczdTRW5GcU55UU1Ca1NKUnNZMTVCcEw5Zk1XaFFTTGFrQ3RicXZVSmFOT1NPa3hRYVVUVHBOZERFa0JUSDVjZjVMSWVJbndZcGlBb2xTendEVGdHWW42SkFyWmRDWlExYzFIbklIQQ?oc=5"
-  source: "NewsBreak: Local News & Alerts"
+- title: "Sheriff: Significant damage after fire at rural Kansas home - Hutch Post"
+  url: "https://news.google.com/rss/articles/CBMickFVX3lxTE1Cak5fNEZfaWMtejZlMS1NVHVLdmhRQ294djZDWEtFVjZYc0FPa3RfbEVvT2dNMlJQM3VMZ2dOdEZpblhyOWlvUHFJcGhtNVRpa0YyQ1haM2xiQnF6Rm1rM3RfMGdyc0lQZnVTZGhoNGkyQQ?oc=5"
+  source: "Hutch Post"
   published: "2026-11-25"
   matched_keyword: "Kansas sheriff"
 
@@ -237,23 +261,11 @@
   published: "2026-11-25"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Pueblo mayor, sheriff-elect clash over delayed jail agreement - Wichita Eagle"
-  url: "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwNHFaNE9ZY2VvYVJ0NVNNTW1nQ0VBRWFpSU9nSGwwTDlqOUttMVExQ1NVYUU4dDRjY0VodHhKS3RWWDFIdTJwS2FsZkh2eVpVak1wNlRNZFAxemtOMDFib041aW5lY3VnaTVrRldjWFRTS1UtYk9PaWx2dw?oc=5"
-  source: "Wichita Eagle"
-  published: "2026-11-25"
-  matched_keyword: "Kansas sheriff"
-
 - title: "'Overwhelming devastation': Kansas City-area agencies remember life of Raytown Police Corporal Joshua Kerr - KSHB 41 Kansas City"
   url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmg3cUtjWEtudUJKVDJNRUNNVjhiSDNKV1lxZmRYQTdJbWU1OWhxa2EtU0Z4am90UWJuSVRWSkNvdWk3ZVBMdFFCTVZrVklXYTA2VWU2aGZiUFktLXRvNjNHTVh6T0dBN1hYNFR5THYzajBqUXR3UXh5Y2tlMXlfQTV2ZEhSVi1YVmpqNjZtYlYyRUhILWlYSUFSQ3RuOWY2cFFJVWFRQTVRUC1zNk9xTW1iSUFjQQ?oc=5"
   source: "KSHB 41 Kansas City"
   published: "2026-11-25"
   matched_keyword: "Kansas police department"
-
-- title: "Former Kansas school principal charged with enticing a minor, grooming - weareiowa.com"
-  url: "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOGJOVkpaRERUUS0yTXZ6MnJ1R09SLTdUaDVoZ1ZXZHVfOUNVQlRzNGVSakYtTWVOZFpHTmtHNGlwX3JLR2ZpR28zdF8xandOSnFyM1dLZ2p1U0lNbVQyWWstaDJTcExvbmhuMXF1cVhzb1JPV0VwRkhjcFROeHFJdWxFSHNzdGU4MlRuaUROQU5NdDdnZ2FfaWJRdFRnUl9HbXgzVVExdmtxNjI2eVZaWlBFaUFXLVp5VEFzcmxBOGQtc2RGWm9BekRldkpLNGQxZGxJQjdRNWpOalRnX1RLNmF2N2ozUEdFdG5HS0VhM2RsWjk5OVE?oc=5"
-  source: "weareiowa.com"
-  published: "2026-11-25"
-  matched_keyword: "Kansas sheriff"
 
 - title: "Raytown police identify officer killed in assault response: ‘Overwhelming devastation’ - Kansas City Star"
   url: "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mQjJEYTFOUE9Rd3dCUGNrQ1pTb0RBX3BhLWc3aDZON2NlR1g5NFBIcEJPb1lhZTdnTTlPN0xPZUpSNTkxUTFtdUVtSEdNVHFhSlFJZk9aNkpYWmRxMVhzQTN2TTc3QUM0dmlz0gFrQVVfeXFMTlhzX1hmc0VIUzkxdGZzYWdZMW1RTXJFeUtTWnpWWE5nWV80UEl5NkFPdTQ3cnozUl9mVlZCRjBPcGtkS3U5eGdqX2UzOVkxZF9iX21YaldQTmw3MFdHb0R4M0JjTU1LS1gyZ0k?oc=5"
@@ -266,6 +278,60 @@
   source: "KSNT 27 News"
   published: "2026-11-25"
   matched_keyword: "Kansas highway patrol"
+
+- title: "‘An overwhelming devastation’: Raytown police identify officer killed in line of duty - KCTV"
+  url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVNsRHI1Z0NsNlgxOVpiTF9CbE5NeHJ3RXM5WmxvSUNhbS1pTGNZYzJJUm4ySW8zYkZQOXhBb3FlbFluTDdXUFJMQXNVSk9oeERVM3RQMHJhLUtpNjRHTmJfTFkxZnJ1MEtXdnh0bFp1QVd5cXhjMmxtaW5SMGxLNWM0cF9MVjF6MGNwdXVNNVBCRVFSTkJ6TFJnZVptQUV3ZjNQYWVxSkMtMmYwZU1N0gHDAUFVX3lxTE0xX3hpU2F4WFZuMk9sYjI2YU1JenYwQVdYaGhBR1BzOVdBbFBhZFU1RjYwa0U1ZW01cnFudnVBVExNeWRRS2hkckkwMVpSZ2Y0OEtZaVhYcTBGTU9vWVNUUFpKcGZiWTBESVNlcWpFUmZEZm5nRFAwdUtkOXdJT3hEdVJ5aFpWRGljY2tQVlFtaWl6R1VhSXBaMWwtV0d5OHdTYTA4dnZtTkZaRXV2dmNLb2NUNzgyWV9PWFBUd2FpdlFCOA?oc=5"
+  source: "KCTV"
+  published: "2026-11-25"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Police capture suspect in 2-year-old Kansas burglary case - Salina Post"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mbnRrb1hFWnFKLUEteVlGY3lvc191QkJHckdUWXlFYnFnS3I3VVMyYVk4RUlfTHdyN2tBcXJmYzVieklWYXNzZ01ubnMzVGpaeEVSTEJvWGJqQUwtUGc2OE5FTVFpQWFWc2ZsVWhkNlNlcE0?oc=5"
+  source: "Salina Post"
+  published: "2026-11-25"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Kansas City private school principal accused of grooming and enticing a minor in Iowa - KCCI"
+  url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXZ3LUQ5WVluckNWR2t6bUNXQ3J5YkRpVnN4dUM1V3IzMEFKMmZScHNkYm5adWxyazdmcklXNTE3ejkzMUd1TkpNTGt2amhxaWFBVlppQk5uUVR5YkxXSU1COUt6cDhIczBkU3ZkX3ZFcFdhNVNIOW9HSXhlVWt0LUx5SmoxMjJwMm1uWG5ndTBQM0ZPUWU5WGFTYlNIc3gwRTNQN2ZPU2UzMVVHandoLTNVWExwaXhHZVExOG9SMGY?oc=5"
+  source: "KCCI"
+  published: "2026-11-25"
+  matched_keyword: "Kansas sheriff"
+
+- title: "Law enforcement community, Missouri officials express condolences after Raytown officer’s death - KCTV"
+  url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUUwbVUyZWtHSXh4N21uaXpqSThsc1d0eGNVTlluaXRoWVV5ejFwUF8ydHphQ3dqVnR1WWVvUXV4TUYxSmdwazBpUWNzWG5UcEpUV1ZyOFBfQUs4MHdQb1M0WlVuRDNMVGt2dnhqQ0VjdlUtTktyNTRSRl8ySTRiOTU2UVlPVDhWY242WDJGNy1OM0l1aDI3b0FybFVXYVFVaUEzMDlXWjE4YTZ2ZExjTnhiLWIxNk8zOFpJ0gHPAUFVX3lxTE9jb1NsOW9YVFFCTXhaOEZRdDJTTldKS0FBTnRTWm9IV0ZjajZRakw1TUQ1Z1g2enhYbFB1T1g5UjZGa2t3UkRKV2VLUmE5WTYtQTBNM3dOVjdBeTVSNGlhRWxBNlpueXhtY0JkY0MzaFBjQUctODJfVG1OM0ExekozNjRQUG00MExtMFhkMFZEWFNJaXlWSklQV1gtYUZOVkhmT1NGTGpGSFpIS3BLYkdkYTJ4UTdkOXBDZzdzN2tqM2hkbkNhQlJRTG9hWDNOQQ?oc=5"
+  source: "KCTV"
+  published: "2026-11-25"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Police ID officer killed in line of duty in Kansas City suburb - Salina Post"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yVnlpTDZzOG5XbFZTcDNIbFBkcWx3dmUxYlJXUUZpRGVJWkNkRlJmdk9EY2FRMG1uNmpjYUVyQU1uQW9uMGM0alFwazE2RFVjNHpzM2ltcDZOU2R3X2pFMHNmX3BMMXE3aGNBTkxqby0zc3c?oc=5"
+  source: "Salina Post"
+  published: "2026-11-25"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Police identify 17-year-old as suspected shooter in Raytown officer’s death - FOX4KC.com"
+  url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelF2Y0hSUThNWnRhc1RXVGtPbVJBSFZPdDBUTW5iT1BfYlpERDdQRkVGZ2NTWkVRTG1rdmNrdGJKdFF6NVlFcnBiQmZlU0hQTEgtR0ZPNlF0UVFsc29tOXduMi0za1Fram1fVmd1UE9Oek90TXdHTWY3eElmdlJiTHhEbjRQWks0TE9fc2dWaWJFNExmTlJMTHNjc05iY0FL0gGmAUFVX3lxTFBoU0dmRmE1MzEtbDdGSGx2RjF5clZoZTNfV0pLN0V3T2dMTlJha3RacXBwYTZESjBzTS1kUl9rZTIzQ21lRzBtT3g2QzZwaXNRUEdQUUxyQkhZMEFXeW9rREdUSDlEOGlMT01QblpLbDhrRFE2b3J1UmJIWHRGSXJQd21jZWozLW5YMjY4NlZ6OGI4X2tIQmhSY2ZlZW5fMnlpY2swcGc?oc=5"
+  source: "FOX4KC.com"
+  published: "2026-11-25"
+  matched_keyword: "Kansas police department"
+
+- title: "Sheriff: Significant damage after fire at rural Kansas home - NewsBreak: Local News & Alerts"
+  url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPck04NW9MaXA1N3Q4Q0pvcnFVeGdTRHNvQkFGTnJfcERTc0ZTRHJIcmVhUmd1cGVoOXQ5MmRlVXlLU2xPWUh6LWNVYXpHR20yczdTRW5GcU55UU1Ca1NKUnNZMTVCcEw5Zk1XaFFTTGFrQ3RicXZVSmFOT1NPa3hRYVVUVHBOZERFa0JUSDVjZjVMSWVJbndZcGlBb2xTendEVGdHWW42SkFyWmRDWlExYzFIbklIQQ?oc=5"
+  source: "NewsBreak: Local News & Alerts"
+  published: "2026-11-25"
+  matched_keyword: "Kansas sheriff"
+
+- title: "Pueblo mayor, sheriff-elect clash over delayed jail agreement - Wichita Eagle"
+  url: "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwNHFaNE9ZY2VvYVJ0NVNNTW1nQ0VBRWFpSU9nSGwwTDlqOUttMVExQ1NVYUU4dDRjY0VodHhKS3RWWDFIdTJwS2FsZkh2eVpVak1wNlRNZFAxemtOMDFib041aW5lY3VnaTVrRldjWFRTS1UtYk9PaWx2dw?oc=5"
+  source: "Wichita Eagle"
+  published: "2026-11-25"
+  matched_keyword: "Kansas sheriff"
+
+- title: "Former Kansas school principal charged with enticing a minor, grooming - weareiowa.com"
+  url: "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOGJOVkpaRERUUS0yTXZ6MnJ1R09SLTdUaDVoZ1ZXZHVfOUNVQlRzNGVSakYtTWVOZFpHTmtHNGlwX3JLR2ZpR28zdF8xandOSnFyM1dLZ2p1U0lNbVQyWWstaDJTcExvbmhuMXF1cVhzb1JPV0VwRkhjcFROeHFJdWxFSHNzdGU4MlRuaUROQU5NdDdnZ2FfaWJRdFRnUl9HbXgzVVExdmtxNjI2eVZaWlBFaUFXLVp5VEFzcmxBOGQtc2RGWm9BekRldkpLNGQxZGxJQjdRNWpOalRnX1RLNmF2N2ozUEdFdG5HS0VhM2RsWjk5OVE?oc=5"
+  source: "weareiowa.com"
+  published: "2026-11-25"
+  matched_keyword: "Kansas sheriff"
 
 - title: "Missouri leaders respond following death of Raytown officer - FOX4KC.com"
   url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHRTeUpINXhyRzRFV0ZEVkZNUWdkRFJrd0xBcHNkc2U3TlpzN1duWkhvckxNTmFfMm9IOXVfcm9zbE1OQXR0cDFjZkRvV1p5Um8yV1lRejNDZkhPQ281VHp1NHJBUkMwZm0xclhUZG5jMjRmczV2dGI0Z0tHR2dZRE1zQlNDcnZhSnFlZdIBkgFBVV95cUxQNGpWY2JjS25nTnpfckJYV2NxZS1aZEZSSG96NVdhN3VEREdoM213Qm5lb1NMU3ZBQnhVUUs4Z0R3SzhxMXBRYmZKZm1lcFQ5WE14cHhfc2JMT0d5M2h4MnRXaHdNWFlfalVBWUVWUXdNT1J2TzBuQzFvY0VCUTVYaG91TmgxbU94UU9ZZ3hER09RUQ?oc=5"
@@ -297,74 +363,8 @@
   published: "2026-11-25"
   matched_keyword: "Kansas police department"
 
-- title: "Kansas City private school principal accused of grooming and enticing a minor in Iowa - KCCI"
-  url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXZ3LUQ5WVluckNWR2t6bUNXQ3J5YkRpVnN4dUM1V3IzMEFKMmZScHNkYm5adWxyazdmcklXNTE3ejkzMUd1TkpNTGt2amhxaWFBVlppQk5uUVR5YkxXSU1COUt6cDhIczBkU3ZkX3ZFcFdhNVNIOW9HSXhlVWt0LUx5SmoxMjJwMm1uWG5ndTBQM0ZPUWU5WGFTYlNIc3gwRTNQN2ZPU2UzMVVHandoLTNVWExwaXhHZVExOG9SMGY?oc=5"
-  source: "KCCI"
-  published: "2026-11-25"
-  matched_keyword: "Kansas sheriff"
-
-- title: "Law enforcement community, Missouri officials express condolences after Raytown officer’s death - KCTV"
-  url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUUwbVUyZWtHSXh4N21uaXpqSThsc1d0eGNVTlluaXRoWVV5ejFwUF8ydHphQ3dqVnR1WWVvUXV4TUYxSmdwazBpUWNzWG5UcEpUV1ZyOFBfQUs4MHdQb1M0WlVuRDNMVGt2dnhqQ0VjdlUtTktyNTRSRl8ySTRiOTU2UVlPVDhWY242WDJGNy1OM0l1aDI3b0FybFVXYVFVaUEzMDlXWjE4YTZ2ZExjTnhiLWIxNk8zOFpJ0gHPAUFVX3lxTE9jb1NsOW9YVFFCTXhaOEZRdDJTTldKS0FBTnRTWm9IV0ZjajZRakw1TUQ1Z1g2enhYbFB1T1g5UjZGa2t3UkRKV2VLUmE5WTYtQTBNM3dOVjdBeTVSNGlhRWxBNlpueXhtY0JkY0MzaFBjQUctODJfVG1OM0ExekozNjRQUG00MExtMFhkMFZEWFNJaXlWSklQV1gtYUZOVkhmT1NGTGpGSFpIS3BLYkdkYTJ4UTdkOXBDZzdzN2tqM2hkbkNhQlJRTG9hWDNOQQ?oc=5"
-  source: "KCTV"
-  published: "2026-11-25"
-  matched_keyword: "Kansas law enforcement"
-
-- title: "Sheriff: Significant damage after fire at rural Kansas home - Hutch Post"
-  url: "https://news.google.com/rss/articles/CBMickFVX3lxTE1Cak5fNEZfaWMtejZlMS1NVHVLdmhRQ294djZDWEtFVjZYc0FPa3RfbEVvT2dNMlJQM3VMZ2dOdEZpblhyOWlvUHFJcGhtNVRpa0YyQ1haM2xiQnF6Rm1rM3RfMGdyc0lQZnVTZGhoNGkyQQ?oc=5"
-  source: "Hutch Post"
-  published: "2026-11-25"
-  matched_keyword: "Kansas sheriff"
-
 - title: "Kansas City, Kansas, police seek missing 68-year-old man, his dog - KCTV"
   url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZW9aWjhTY0V4dmw5UldDRzhlVE9hQXVIMnNJTWNfV1Z4YVZrZ1k1cDNFYTB6dkFzc0hBZG5HSDNUM0xDcC1Kd0VzX2NZN19ZT3FQUkpta0k3MjB5YmJHeGdMb0xZUXI5S2JyOUpyblZ2NVFGNUlVb1J5cUNhdzFGb0ttNV9DbFVMVmpZZmtOOU1LdjlSYVdNSm51S2tSVUt4OG9ZWV9VUXN1QXhMRUw3b9IBsAFBVV95cUxNZW9aWjhTY0V4dmw5UldDRzhlVE9hQXVIMnNJTWNfV1Z4YVZrZ1k1cDNFYTB6dkFzc0hBZG5HSDNUM0xDcC1Kd0VzX2NZN19ZT3FQUkpta0k3MjB5YmJHeGdMb0xZUXI5S2JyOUpyblZ2NVFGNUlVb1J5cUNhdzFGb0ttNV9DbFVMVmpZZmtOOU1LdjlSYVdNSm51S2tSVUt4OG9ZWV9VUXN1QXhMRUw3bw?oc=5"
   source: "KCTV"
-  published: "2026-11-25"
-  matched_keyword: "Kansas police department"
-
-- title: "Jefferson County man seriously injured after semi truck overturns in highway crash - KSNT 27 News"
-  url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjg4OHJMQjBLS3doREVxQTlJZHNGSGlCbXVvSmhpbC02RklNZmVqNEpYOG5hbkNIQ1BRdzdnSUloUm04TE01WjhPZmNScmJBWTJoZnRUUEQ1Umd1a2YwaVUyVk13U3ktYjh6bGcwYk5yRlk4eG5NZXZGd0c4dVI2a1BqRV9EWWR2eHVLY1o0TnJEUnlmeEJJYlJXTGV1YzZVRVNFeHlleFlWZUVwR0daQ0RPZmZfQnFJS2xGag?oc=5"
-  source: "KSNT 27 News"
-  published: "2026-11-25"
-  matched_keyword: "Kansas highway patrol"
-
-- title: "‘An overwhelming devastation’: Raytown police identify officer killed in line of duty - KCTV"
-  url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVNsRHI1Z0NsNlgxOVpiTF9CbE5NeHJ3RXM5WmxvSUNhbS1pTGNZYzJJUm4ySW8zYkZQOXhBb3FlbFluTDdXUFJMQXNVSk9oeERVM3RQMHJhLUtpNjRHTmJfTFkxZnJ1MEtXdnh0bFp1QVd5cXhjMmxtaW5SMGxLNWM0cF9MVjF6MGNwdXVNNVBCRVFSTkJ6TFJnZVptQUV3ZjNQYWVxSkMtMmYwZU1N0gHDAUFVX3lxTE0xX3hpU2F4WFZuMk9sYjI2YU1JenYwQVdYaGhBR1BzOVdBbFBhZFU1RjYwa0U1ZW01cnFudnVBVExNeWRRS2hkckkwMVpSZ2Y0OEtZaVhYcTBGTU9vWVNUUFpKcGZiWTBESVNlcWpFUmZEZm5nRFAwdUtkOXdJT3hEdVJ5aFpWRGljY2tQVlFtaWl6R1VhSXBaMWwtV0d5OHdTYTA4dnZtTkZaRXV2dmNLb2NUNzgyWV9PWFBUd2FpdlFCOA?oc=5"
-  source: "KCTV"
-  published: "2026-11-25"
-  matched_keyword: "Kansas police department"
-
-- title: "Suspect accused of killing man at ex-girlfriend’s apartment in Kansas City - Kansas City Star"
-  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIN2dYcWhVLTVjNzRRaVNPdEtTMkR3SFpDM0NfejlaWlhtcGxXbnpFZG54Rm1pSlhUQ2gtaXdfWnIwVmRhdVV6SE1nb2lldUxLVmd1WjgtazZkd3pLa0llQ1NnZ3UtMjI1YzhFTzgzSHhHVUHSAXNBVV95cUxQMWpuQjNzWE9UamI4VFQ3azFpYkFab1UzQmNlUnB5VUNQM2l3UlNKdmhPZTZnN2FxVzlSWVZfajVJRm5icXd6UXFhdWlUSnY3MGFhMmozdXdxY0JmRnNSZmdWcUJuV1MtREtBUDJzSUdpdUg0?oc=5"
-  source: "Kansas City Star"
-  published: "2026-11-25"
-  matched_keyword: "Kansas police department"
-
-- title: "Sheriff: Significant damage after fire at rural Kansas home - Hays Post"
-  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SOWlTR0RhQmlLVUN3RlBXQWN6NElOTm9PTm1PUFNsMXJhX3lzS0hBY05JRFJaVDk2aFdQUk9MNzFzd3BHVDhMZHlQZmlhLTlfSWlKbUNvLS1fanpCZGFLLVYxMFdFUDBXOTl3SkdhY3c?oc=5"
-  source: "Hays Post"
-  published: "2026-11-25"
-  matched_keyword: "Kansas sheriff"
-
-- title: "Silver Alert issued for missing 68-year-old Kansas City, Kansas, man - KMBC"
-  url: "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0JSNzR5eHZYUkdJSTRRY1JJUl94TUJBQmp4R2JCQmtmTFZrUTJJWkhwcUFIV1B4RzVHMmo2OVdkejhnXzAya1BXc1VVM1ZVMVJzTFNIR05pNEtOWVRqS0JXR05OWUlMc29EdGhENXJ4VEhPWVVIUTliZEo5b1dRb3h4ZDFJa3d6NlFVWFV3S3VKQ19MRVFreHF4TlUxdw?oc=5"
-  source: "KMBC"
-  published: "2026-11-25"
-  matched_keyword: "Kansas police department"
-
-- title: "Police capture suspect in 2-year-old Kansas burglary case - Salina Post"
-  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mbnRrb1hFWnFKLUEteVlGY3lvc191QkJHckdUWXlFYnFnS3I3VVMyYVk4RUlfTHdyN2tBcXJmYzVieklWYXNzZ01ubnMzVGpaeEVSTEJvWGJqQUwtUGc2OE5FTVFpQWFWc2ZsVWhkNlNlcE0?oc=5"
-  source: "Salina Post"
-  published: "2026-11-25"
-  matched_keyword: "Kansas law enforcement"
-
-- title: "Sheriff: Significant damage after fire at rural Kansas home - JC Post"
-  url: "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlWUF5Y1l4ZENXMUxQSEFHM0k3NUpKQ0Q3S212eFRCN19wMENmWmllenZyRkpkdTJPMHVCZWFRQlRxaDhHNnZYckNVNFRyaTFvSU5keVNRZ2JQdVAtQlFkUmg3Ym52UjkzcUhuQVpB?oc=5"
-  source: "JC Post"
-  published: "2026-11-25"
-  matched_keyword: "Kansas sheriff"
-
-- title: "Flags lowered, memorial forms for Raytown officer killed in line of duty - FOX4KC.com"
-  url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUZiOFVyNG9rOTBUeEZYSVZPWEREaGNHRzBuM05RZEMtVzJSRVF2V0JUX1NiYi00RGN3SzFsYUxrTExlbktZVDBlZjBmYkZWb3NJZXhLZHdRdm1UZUZLejJES2dFM1BtN0RjMzZwVzFTX19DdENDbl8xYXlxeXV1c0VOMXZ1N1RpM01MdVZmb3g2clhNajlUSWNwVGXSAaIBQVVfeXFMT2FGX2Z0a21JRFd0Sk9vRFBkM0lMcTNzN0RHZm9XbXF3NVh2VG5kMkVVVjl2cGxxVHdVa1RzUTVLaE5LbmNmdnA1UTU0aklSNWx2UG5SdlA3WXVEVWNvX0tCRHJPZFB2dl82c2dTYjAydkRtdjZMdGdFRGtRcm9QVjJWbTZQZXBIOW9NdFF1QmExQURwUEVzZTg2VXVFZ1JIaFFB?oc=5"
-  source: "FOX4KC.com"
   published: "2026-11-25"
   matched_keyword: "Kansas police department"
