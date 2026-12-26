@@ -7,9 +7,27 @@
 # not verify, and does not endorse -- the News page renders them
 # with that disclaimer attached. See README.md for how to change the
 # keyword list, the schedule, or turn this off entirely.
-# Last fetched: 2026-12-25 18:10 UTC
+# Last fetched: 2026-12-26 17:12 UTC
 
-- title: "Jackson County inmates damage detention center during Christmas Eve disturbance - Kansas City Star"
+- title: "Kansas City man killed in shooting at family gathering on Christmas, police say - Kansas City Star"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3YXlCck01LXN1bGZHVGdneEdWZXVxbVFJd3RXeUY5MkNFNVNPLU94ODd2SW1oZl9wQ2pTOXdyUW5QcC1rSGhHLUx2dHU2dWdhVmFXUUpkdmRLQnZMSV9tMEF0WnpFUDA5MXhmOHhBNF9tdlnSAXNBVV95cUxQenFnYkVfeTZ1cmJYaGpySEt1d3pyUlZnM0wyby0yR0hYTDNaOERmVWNBRXhvc2pZYUt2Wk1lQ1NYbzl1LWM5UVJRYkRfZ0tIbWM4Q1RGaFMweFY1RkZGUjYyZUlHQThucUtwd09jUmxkUjQ0?oc=5"
+  source: "Kansas City Star"
+  published: "2026-12-26"
+  matched_keyword: "Kansas police department"
+
+- title: "Man killed at Grandview Christmas gathering; venue cancels remaining 2026 events - KCTV"
+  url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2I0Qlo0S2U2aThRMGdvUVBSS0RzU000VkprVnVKbklKSnFKQXBIMHVWTHlxWkJDRFZjcWdDZGpTMVk3ZDh3aGczTTVrbnZXZEtkaEpyU2VldE9Fd0ZxZ0RRRTJzQ21QZmZlWktYN3dzZHZjMlpFeHdsZlJwWTItYnI2OXFsbzdhaVdxMzFab0tVRHN3QV8yS3NfaUpfYlVYVDk3ZV9PU1ctRE45akdR?oc=5"
+  source: "KCTV"
+  published: "2026-12-26"
+  matched_keyword: "Kansas police department"
+
+- title: "Kansas City Secret Santa spreads kindness with Independence police - KMBC"
+  url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGtXX3Z4OU5MNlVIVjBhczZlTUlMZVdwd1BWX2RkNThiaFY2ZHZiMlhkWi1MVlZ3RFpvYkxJUjR0djVCZzdLdlhXWGxXdXZCYUNiVGloMFBPYTkxRXpHV2M1eEN4Vlc4RVJOdHZFQzVVWWtLbFM5RFRPNlp2Y3dRTlJILU1JWGZqQWFYbXVrRXZhZ0kwYXMzTDZHbzAyMUVZQ0Fj?oc=5"
+  source: "KMBC"
+  published: "2026-12-26"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Jackson County inmate opens cells in Christmas Eve detention center disturbance - Kansas City Star"
   url: "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDOTFLTVB5UFcxQjRwaktzVUJjU2FfVmU0U0NTeTdPLWxLdklSandVcXJQZGgxb0lfb0I0NF8zazY3eDBKYkpkTHB1Ny05eDBmQzhnTU5sWllVczRLcnRxWWdzTURvdEhwMEZTeEM5dHJrNmvSAXNBVV95cUxQVnF0bGdzOFFHd3ItYWJBTXpKbVJUVXZ2b2lGR0lMOUx0U3JDTWV5RnA2aUtteTlvNV94WUVGQUNMUGdhQWdWOUZUd000Q0hoVWl6QndqMWcyOEtnRC1UZTRXdFdzVkNBZlVpcXBickdmU2RR?oc=5"
   source: "Kansas City Star"
   published: "2026-12-25"
@@ -27,9 +45,9 @@
   published: "2026-12-25"
   matched_keyword: "Kansas police department"
 
-- title: "Police discover mushroom grow operation in SW Kansas - Hays Post"
-  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jZzFvTVFwcmN0Y2NmMVdmNl9VaFhHcHZGWGRZWkFoYkpjWnZGZ1JfSzlaZHV4R3ZXTExPUTM1ZVZxdlppY18xcDc5VFpnSGVlejBhM0hFeVlYVGNWc2JUQWFScU5td284MnJVVktBakc?oc=5"
-  source: "Hays Post"
+- title: "Police discover mushroom grow operation in SW Kansas - Salina Post"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ST2ZGckFWTDlJd3RuZ1BDNmFLdElOOVpmRTNRdzlDRGRva0VUQkRRbndHODZPMFUyclg0cHk3dVZnYk5jZ0U0cVBIeFNlUndvUHVKUWFMRURaSktNV0xFN3IzNkY3MUVndUdYeXlpNm5uVTA?oc=5"
+  source: "Salina Post"
   published: "2026-12-25"
   matched_keyword: "Kansas law enforcement"
 
@@ -39,17 +57,17 @@
   published: "2026-12-25"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Kansas City Secret Santa spreads kindness with Independence police - KMBC"
-  url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGtXX3Z4OU5MNlVIVjBhczZlTUlMZVdwd1BWX2RkNThiaFY2ZHZiMlhkWi1MVlZ3RFpvYkxJUjR0djVCZzdLdlhXWGxXdXZCYUNiVGloMFBPYTkxRXpHV2M1eEN4Vlc4RVJOdHZFQzVVWWtLbFM5RFRPNlp2Y3dRTlJILU1JWGZqQWFYbXVrRXZhZ0kwYXMzTDZHbzAyMUVZQ0Fj?oc=5"
-  source: "KMBC"
-  published: "2026-12-25"
-  matched_keyword: "Kansas law enforcement"
-
 - title: "Kansas sheriff’s detective arrested - Hays Post"
   url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PSC1td0l4RWRURHA2alFlc3pfWmp3T19Kb0xTQlItUExsN2RPa1ByRzhLY2ZjMVhqZW9WQ3JmSi1Gd19PWWpSX1N3a1FPajlkM29BSzlpSVZrT01EdjY1UmVXMWtxdUxXZXpXaUJyTFE?oc=5"
   source: "Hays Post"
   published: "2026-12-25"
   matched_keyword: "Kansas sheriff"
+
+- title: "Police discover mushroom grow operation in SW Kansas - Hays Post"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jZzFvTVFwcmN0Y2NmMVdmNl9VaFhHcHZGWGRZWkFoYkpjWnZGZ1JfSzlaZHV4R3ZXTExPUTM1ZVZxdlppY18xcDc5VFpnSGVlejBhM0hFeVlYVGNWc2JUQWFScU5td284MnJVVktBakc?oc=5"
+  source: "Hays Post"
+  published: "2026-12-25"
+  matched_keyword: "Kansas law enforcement"
 
 - title: "Kansas officers take time to sled on the first snow of winter - FOX4KC.com"
   url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeGJBUS1ocTFIZDBkanp4RFpzaWl5VGlXX1ZuMlBUdjFaM3JjbmoyMXcwc3ZMVDFnSTJ4VFdjcnN0aHE5Y291bTJMSXkzUDJjeXNjdHJNVmRMSkkyd2VoRXluY2tYaFdNaTZiTmdaajVhejdWTW1rQXBJTm8taXdNeWlkRkNRc2FwRjVMU0Q1a9IBlAFBVV95cUxPcEZjRjdGSUIzellVNGdJQnluRmRKWjJSM1Vwd3Q0T0NMSzI3eE9Ja2pZRWI2NmRkTHNFYVJFVmlDM1ZZWTlYQjZHRmpVSi1HSk1SbkQ0NmJkVlE4cWw4a0drNFpGSXFkS2RPUGNxU2RkbUJEa2FSeGt5V0VUOE5OT3pZaGpIQW43ZHNzS0dQa3pfY1JZ?oc=5"
@@ -75,39 +93,15 @@
   published: "2026-12-24"
   matched_keyword: "Kansas law enforcement"
 
-- title: "Police: False report of active shooter, victims at Kansas motel - Salina Post"
-  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OMEFNWGZIZi10NEs2ZlFtUVY2eW9fallsWDRPRHlBWjBmLWk5QzE4WDBSLXNNc0VZc2trQXlMa0ZFLXVJY3FpSF9PYkI0ZllhaThIMnZmQmw2U1BYcDJvaHV6el9RcDRFR2JtanQtbDYxWG8?oc=5"
-  source: "Salina Post"
-  published: "2026-12-24"
-  matched_keyword: "Kansas law enforcement"
-
 - title: "Kansas woman hospitalized after car strikes a semi - Hays Post"
   url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CTmFiV1hNV2VpcFI2TllJYXBCdzhKSGRkSUlsRWlNNnBZT0VvQVk3NnZwZExCTU8wVnRhUGYzUGV6eXY3UE5haXdZNDBFeUMwdTl0Y0hxTVJ2LUxCMXJsaVZlSkJoZkd3bFFRelVhaFA?oc=5"
   source: "Hays Post"
   published: "2026-12-24"
   matched_keyword: "Kansas highway patrol"
 
-- title: "Couple, 1-year-old involved in car, semi crash - Great Bend Post"
-  url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lSWZkaXJ5ODFuNjhGaXlLWFp5NGc4cTFkeEhQckdvN3lQS2traGhMTVZSbTJDN2U4eU1BWm03LU16VkJBdDhRRnV4SkZpWTZmRU1POHoyZmlLZkJxNnVpc2FqNkNBa29tSFVnWWk4a0tVb3d4QzlR?oc=5"
-  source: "Great Bend Post"
-  published: "2026-12-24"
-  matched_keyword: "Kansas highway patrol"
-
-- title: "Homicide: Kansas woman allegedly shot her father, 2 siblings - Hays Post"
-  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvRFUzbFNuU0l0VVVkVDN2bWhsUThpbVVteWlGR0FmR1dBckF6dFhIYnY4eFJUcXBQdzFuQXJfZzNydXJxNHRtc1FiUGlKU0Zoc0lWbUNYWjhhaXJ3T25uLTBmWWpCSkNGTkYwT09WU3Q?oc=5"
-  source: "Hays Post"
-  published: "2026-12-24"
-  matched_keyword: "Kansas law enforcement"
-
 - title: "Kansas City police are clearing homicides at a record rate — with a few caveats - Kansas City Star"
   url: "https://news.google.com/rss/articles/CBMia0FVX3lxTFBERTFHLXZ6Zld3VDFDVmJJNjZSVFhwYnFJQzZtZ0lQdUpGWElUMVR5SUl4Vk52cUoyVExFbVdGY0Zha3RWSjNRbml1TGVURGJxZmpRWl9iZmQwVG4yNUpjejVNTXFOSElITkZz0gFrQVVfeXFMUDFtUXBrUU1veTIzeDg5UHp0WUxrd002eDg1a3Flb3dwR210OVh1VnZhMFFXYUtaclYyWmFiZmsxUTNvdlRVemE2bUh2QmppWGZ4ZXNvQWdlWkRycHAxZTVXMTJvTmJHRVdpVWM?oc=5"
   source: "Kansas City Star"
-  published: "2026-12-24"
-  matched_keyword: "Kansas law enforcement"
-
-- title: "Halo Act: Kansas law bars approaching local, federal officers within 25 feet - ABC News - Breaking News, Latest News and Videos"
-  url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2xHWGhWUkVFX092cHNFMUUxeXh6TXpKMkZ5S291NmFwMkVuM3V6NDRmb3BWRFFJT2dxTWVrOUlaX0xPVWRud2lmTWFqb2F3WEl2Y2JVVzY2bS14VXhmVUduVWhITDFSRWN5b0hVQXpPR29ZLVlwcngxc0hiaklyU3ZHSWlWWWhjV3h5SXoxR0JjZkZTcDdj0gGcAUFVX3lxTFBBSFpHTG1BZ2Z4RjEzc1g2SFlPZXpUV01QY0FTT1Roc29PODRyRGdNZ1d0bENpVlgwbUVocS12djBveW9hdGtpQXYyVlN0eUdwR3dPaS12WDZVSlhIZVgyVkZUb1RCS25yNzdnUHlVNVZnczU3aTVJS19YdHp1NkRVUi1jS2ZqcUdkTmdJbTd4TU1xcjJGTHdoZVB3ZQ?oc=5"
-  source: "ABC News - Breaking News, Latest News and Videos"
   published: "2026-12-24"
   matched_keyword: "Kansas law enforcement"
 
@@ -128,6 +122,42 @@
   source: "FOX4KC.com"
   published: "2026-12-24"
   matched_keyword: "Kansas police department"
+
+- title: "Five men arrested after anti-trafficking operation in Kansas - KSN.com"
+  url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNktvTnRYWHpXRk5kdWlabGpHdDZlby10QWxMRkM2NGpxT29VSndXemZXVHlkS2VyM3NXaHJ0TnRPcjJod1M3VGVacUlHU2YzXzc3LVRKeXlPNkdEM1QyTVlMZ0g2X3EyUWFXZWxkcUJUcFhKeGxtanlBYWppY3JJYkVmY0ZvX1h2dGF0ZF9qTHlVMFhGSlVEbjZXUTE0XzlEZDdrTVpxdjJiZ9IBrwFBVV95cUxNcDN5eko2by1RN0JoOGdiQXBodzdmMF9MZ3ZHQ3J6Z3JLOFFQdDZhY1lQUDNHWEZMZVE4UmM5XzcwQzhGUkxiQzg4NWRhWVRoczA2U1p0VXJMQ0ZlUlhWQTFFT0h5V0g1bEVyQUNlOTFTOXBiajlmd2Y2RFUxZWtGMW1BUk5GR1p5czRRNERIa2RwbVBIeUptQUVBVzJZMzVPWUhLcHVMeHBFWkIweTRr?oc=5"
+  source: "KSN.com"
+  published: "2026-12-24"
+  matched_keyword: "Kansas sheriff"
+
+- title: "Driver hospitalized after car slides into a ditch - Great Bend Post"
+  url: "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjUGFBNkkxcVdhQWZyZUp6VW9rVUJlSWdULVJlb29adTlnNEJSM2dvWEZQcGVTcVFtTWdnZHcxNmhNVjRpTkxWaFJKTFByMVk3bF9xQU56NzJIeUEyejR4LWVtQm1sVnRoSVh4YWdkTmFUUDJiUjBV?oc=5"
+  source: "Great Bend Post"
+  published: "2026-12-24"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Lansing man charged in Leavenworth homicide, officer-involved shooting - FOX4KC.com"
+  url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3lZeE5EWldoWmxaS2NENS13YkxrZW5GTHBLVE1xelJxMmNPQkp2OWxMblBCVFVRU2lheWU5Mmk0cWVTbDJISU9BWGhzQy1MV0dfZjhqOGNDaHYtMkJSQ2ZkczVhbk1YMngzWkxyNXJ4a1ZqNVhMUGNweVRZSmVIbEE0akNsb0doc0xSWENYZGdqLUhUYUNKQlhB0gGfAUFVX3lxTE1pOVR1a0NUTlVFb3FDYWVCWGlJeVV6TGFOTm81ekY5dVdYdDJPcW5ielR2RlV1N1VaQzFfUWtVQWN0LVRwdVVEdjN6VXBRZ3hMdmFWZU5aOEtlSHRyNk54ZjQxbmlMSlBqTjZBR2wxajE3ZVlYYmxjaTNHRGxFQjFJSE5BcjE0MUh2ME5BeVhvUmtYWW0wMDZUSTdKM3Z6OA?oc=5"
+  source: "FOX4KC.com"
+  published: "2026-12-24"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Police: False report of active shooter, victims at Kansas motel - Salina Post"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OMEFNWGZIZi10NEs2ZlFtUVY2eW9fallsWDRPRHlBWjBmLWk5QzE4WDBSLXNNc0VZc2trQXlMa0ZFLXVJY3FpSF9PYkI0ZllhaThIMnZmQmw2U1BYcDJvaHV6el9RcDRFR2JtanQtbDYxWG8?oc=5"
+  source: "Salina Post"
+  published: "2026-12-24"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "Couple, 1-year-old involved in car, semi crash - Great Bend Post"
+  url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lSWZkaXJ5ODFuNjhGaXlLWFp5NGc4cTFkeEhQckdvN3lQS2traGhMTVZSbTJDN2U4eU1BWm03LU16VkJBdDhRRnV4SkZpWTZmRU1POHoyZmlLZkJxNnVpc2FqNkNBa29tSFVnWWk4a0tVb3d4QzlR?oc=5"
+  source: "Great Bend Post"
+  published: "2026-12-24"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Homicide: Kansas woman allegedly shot her father, 2 siblings - Hays Post"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvRFUzbFNuU0l0VVVkVDN2bWhsUThpbVVteWlGR0FmR1dBckF6dFhIYnY4eFJUcXBQdzFuQXJfZzNydXJxNHRtc1FiUGlKU0Zoc0lWbUNYWjhhaXJ3T25uLTBmWWpCSkNGTkYwT09WU3Q?oc=5"
+  source: "Hays Post"
+  published: "2026-12-24"
+  matched_keyword: "Kansas law enforcement"
 
 - title: "Four men arrested on suspicion of child sex crimes after multi-agency operation - Wichita Eagle"
   url: "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zR3FkNDN4emNxVS1DOXNBbmdWeEl4c3RCVnVFVWQwZGdRSVg3bGFnbUdWaWVoY2hzV1JEMldnVjNsQ0VUZUx2dmFlaG5YNFBhOXlHNF9HbW8wZ2djVS1EaDNoMnNIUGNCSkhaR3dR0gFuQVVfeXFMT1gwVkpFSUZyZnVrOUMyTkJGNEEzX09pNWF3Um5PUGVBQThCZUhxN3daZi1vRWZsU2xBUHhoLVhrRmJGYVBiVURtdWVsOFFQMG1JYUo2Ykw5QXp4Ykg0SGswSDlaRnVVT0xERl8tRVE?oc=5"
@@ -165,12 +195,6 @@
   published: "2026-12-24"
   matched_keyword: "Kansas highway patrol"
 
-- title: "Driver hospitalized after car slides into a ditch - Great Bend Post"
-  url: "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjUGFBNkkxcVdhQWZyZUp6VW9rVUJlSWdULVJlb29adTlnNEJSM2dvWEZQcGVTcVFtTWdnZHcxNmhNVjRpTkxWaFJKTFByMVk3bF9xQU56NzJIeUEyejR4LWVtQm1sVnRoSVh4YWdkTmFUUDJiUjBV?oc=5"
-  source: "Great Bend Post"
-  published: "2026-12-24"
-  matched_keyword: "Kansas highway patrol"
-
 - title: "Sheriff: Wanted Kan. suspect jumped from vehicle during pursuit - JC Post"
   url: "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IcnRQWXBuaGpmVk5JejB0bE9BbmxNQUowNi1TUGJTcUtZNF94R3FXSUtYQ2tPeUVJYlFPNEJXc3NLc1ROS0xVQ1ZkTDd4MFpHRnl5Ql9hNHktdm4zbkNtWkdjazNRZzlwNWVzVE9B?oc=5"
   source: "JC Post"
@@ -195,6 +219,12 @@
   published: "2026-12-23"
   matched_keyword: "Kansas police department"
 
+- title: "Former KS Police Officer Arrested for Allegedly Pointing Gun at Juveniles - Ad Astra Radio"
+  url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnBzdUpmN1l1bkFaTWNSZVBqQm9uTE9BMm1CeWRQeHZQLXlPV2ZKNkpHcGJ5aEJMVVBjSmc3Z2s2Um84aUZmODZuWG1nWFNJZ296UGs2QTQ3Nm1FOFFSYkxRck9ubXc1Q3RUQzVvZUxQOWM3aS1oWGhqNXI5cDJ3UUV0NFpBaWZ6TldmWC1vY0VVTWZqV09iaHVDNU1FVDRwY2xOaERaVUw3ZnBkSXNWaERDaw?oc=5"
+  source: "Ad Astra Radio"
+  published: "2026-12-23"
+  matched_keyword: "Kansas police department"
+
 - title: "Kansas Highway Patrol: Icy road conditions contribute to crash on I-70 in Saline County that killed Abilene woman - KWCH"
   url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0ZnaE55c0hsSUJHcEctOE9JalI0dnBDRnJYQ0VjQ3BwREV5dnZSSUw3UTlCNlZEenBmX2o3NXp6VWlDUmJqODhmUDBNLVVKRjl0aUc1b1M0S3owTzBHTkI2QWJzVy1rVlhPSG5iMjM1dkhHMDAtX0x2cVBVTWhkSTV3S1dEdHB3dmlGeHBwcjE2czJZR2hWLTh5R0tYdU9ydWZKbm9IVDVjdU9vTks5bDhBUVZBUXZXbUNTdlprRXpmMElhc3VXajZNTGl6eTRNVFHSAeYBQVVfeXFMTldFdjRuXzVUclQtRnlJaVQ5SlpWQmd6c3lveDBTY09DMEJTYW1XRWFaOVc1RzlQYnFCQ2x0MmcxMzlYSlhUSTlDcWt5b3IzQUZ5Q3FyV2NXYVZWZ3RCVTVCZ2s2eVo3ZDFoN1p5YUFueWFWZ29zbDhFLUVWdm1EMmUxMDlfbEV3U3ZSQmZIN3JEZW9DajQwMm1FZzlQUG01U1Rvck4tMF9KUDBOa3pJQ3BNZEk1MGZWU3B0YVlodFFtaGtocWtjc2hYR3VvenVrSmtDeTh3WDJZalJ3RVZWajA5MlBuVlE?oc=5"
   source: "KWCH"
@@ -206,12 +236,6 @@
   source: "KWCH"
   published: "2026-12-23"
   matched_keyword: "Kansas highway patrol"
-
-- title: "Kansas man accused of violent attack on a woman - JC Post"
-  url: "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aeXVhajdDLU14X1NVR3VvV09PalJqQVRaYVpNUC10MjRSTEdYcGZ4R25zRER5RmtDU2hVTjM5SkNoeHdaTlVnNnRKb0tnTjdNU3BST0k0bmxIZ3RuZXR1bTRJdFlOT3VQcTBwSEdn?oc=5"
-  source: "JC Post"
-  published: "2026-12-23"
-  matched_keyword: "Kansas law enforcement"
 
 - title: "Kansas judge dismisses lawsuit challenging Wichita’s use of traffic surveillance cameras - Kansas Reflector"
   url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWtlOW5vb3Z3cFFzZkZNWnRvaUltNzhPZkpHMjhiblFnUnNBTHBzN2N5SnpFY3M4c3B6LU5JT0ctaWhZRG91VzZUbi1BQWRmN082bktBWDdnT1pKclBLMW9aTzdsdUZkanZxVTJ0amxUNThSMDljMzlNSU5MTjBaWXljYkxMWVdkcEJucFgxUVU4U2hzNWFxeXMwRk5nZFczWEhnUkVlczBGUHhVM2I5a2E4a3R3WURMNEJSVkhQaGt4TXZEcEE?oc=5"
@@ -249,12 +273,6 @@
   published: "2026-12-23"
   matched_keyword: "Kansas highway patrol"
 
-- title: "5 hospitalized after 4-vehicle I-70 crash - Hays Post"
-  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE93ZGhibUlIUmlIV25MVzdBSjdIcHNCOEZoSlpiWTZodWlnbDVHVjlTLWdILWFQbWZDcXdIOWlBc2xqbkZUVXJUTnhvdzZLUDJOT3NYSzJPTTJJTS1wZ3h2RjZQd2dxZ0ttanN6NjFxX0s?oc=5"
-  source: "Hays Post"
-  published: "2026-12-23"
-  matched_keyword: "Kansas highway patrol"
-
 - title: "Wichita shop attacked online — for giving Christmas bikes to traumatized kids | Opinion - Wichita Eagle"
   url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVVMSi1lOTUzNDY3MnRZODJLZ05EQWZoY0JRdEYxd1QxcU05RmpIbVkxR2RGZmdvVThZLVFlNERjbWhPMUZSVnNsMlNIS2xvQXc2WHN5UEk2MVpkekdsbUtvR0pHdGE5cFQ2MmxUS1ZCNDR2YzBXclVGejBPX25MdHRNS2JNVXBiX3fSAYoBQVVfeXFMUG5ITzYwd25xUHZrd29WaUxVLUNsaHVaTHFHcEFzU0kySlFvWU1vUjc1UzllUVptQnBHekh1VE1IOVJqTEJRN0diSkhUSFhYYWdjdXNReWp3NXlUeC03VUNQVHo2b0xKZGktU3g0d0o1TFJuS21IS3hqR2RtSzFaQXEyXzdRM3UzUmNR?oc=5"
   source: "Wichita Eagle"
@@ -272,6 +290,24 @@
   source: "Northeast News KC"
   published: "2026-12-23"
   matched_keyword: "Kansas police department"
+
+- title: "One person is dead after a crash in Sumner County this morning - Sumner NewsCow"
+  url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWo0Skw4X19ZYVoxNE5lczl5a3lrVURWZzREc08yZExKTDdYMzh4YmVhcmpjRVVXZmtkaDBOc0NYWUF3VF91VUNSeU1XUDFyRTFwcDdoSzJMMkJjNnZLTFNSTG1KdGxWN2RYVzVydGxzUVJXMzB5LUF5VTRHcTJEU3I2d2J3N2c?oc=5"
+  source: "Sumner NewsCow"
+  published: "2026-12-23"
+  matched_keyword: "Kansas highway patrol"
+
+- title: "Kansas man accused of violent attack on a woman - JC Post"
+  url: "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aeXVhajdDLU14X1NVR3VvV09PalJqQVRaYVpNUC10MjRSTEdYcGZ4R25zRER5RmtDU2hVTjM5SkNoeHdaTlVnNnRKb0tnTjdNU3BST0k0bmxIZ3RuZXR1bTRJdFlOT3VQcTBwSEdn?oc=5"
+  source: "JC Post"
+  published: "2026-12-23"
+  matched_keyword: "Kansas law enforcement"
+
+- title: "5 hospitalized after 4-vehicle I-70 crash - Hays Post"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE93ZGhibUlIUmlIV25MVzdBSjdIcHNCOEZoSlpiWTZodWlnbDVHVjlTLWdILWFQbWZDcXdIOWlBc2xqbkZUVXJUTnhvdzZLUDJOT3NYSzJPTTJJTS1wZ3h2RjZQd2dxZ0ttanN6NjFxX0s?oc=5"
+  source: "Hays Post"
+  published: "2026-12-23"
+  matched_keyword: "Kansas highway patrol"
 
 - title: "Kansas officers found 45 bundles of cocaine in her vehicle - Salina Post"
   url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE44NW1ldVhhUGlBOEM3U0JXRmJuUktWUVN6MTJtOUxEUVNheUh0dkJjZVg1ZVVDNlFPRXpjNUdXVWRxWE1XQXBSRmsxRlJQWnk2bzVVMWhtOVhTMFIxcDdhSkg0V1RxY0oyZ3ZncDJHbVRSM3c?oc=5"
@@ -296,12 +332,6 @@
   source: "KWCH"
   published: "2026-12-23"
   matched_keyword: "Kansas highway patrol"
-
-- title: "Former KS Police Officer Arrested for Allegedly Pointing Gun at Juveniles - Ad Astra Radio"
-  url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnBzdUpmN1l1bkFaTWNSZVBqQm9uTE9BMm1CeWRQeHZQLXlPV2ZKNkpHcGJ5aEJMVVBjSmc3Z2s2Um84aUZmODZuWG1nWFNJZ296UGs2QTQ3Nm1FOFFSYkxRck9ubXc1Q3RUQzVvZUxQOWM3aS1oWGhqNXI5cDJ3UUV0NFpBaWZ6TldmWC1vY0VVTWZqV09iaHVDNU1FVDRwY2xOaERaVUw3ZnBkSXNWaERDaw?oc=5"
-  source: "Ad Astra Radio"
-  published: "2026-12-23"
-  matched_keyword: "Kansas police department"
 
 - title: "Larimer County Sheriff's Office shares video of armed robbery suspect - Wichita Eagle"
   url: "https://news.google.com/rss/articles/CBMie0FVX3lxTE40WlUwblNoVlNCbW5lSWRZajhCUTl3VVQ3R0dhNU1MblFTQlVKUVdCMlJJbnVqakVvUXVndU9SSXRHWkp6MXZVa1ZIRnExR25LYk5aQnNxalRZR2pXTFM3dklvcy1YNFVPcGFMVjVVOWxGM3lrZm9yLUM4RQ?oc=5"
@@ -333,38 +363,8 @@
   published: "2026-12-23"
   matched_keyword: "Kansas highway patrol"
 
-- title: "One person is dead after a crash in Sumner County this morning - Sumner NewsCow"
-  url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWo0Skw4X19ZYVoxNE5lczl5a3lrVURWZzREc08yZExKTDdYMzh4YmVhcmpjRVVXZmtkaDBOc0NYWUF3VF91VUNSeU1XUDFyRTFwcDdoSzJMMkJjNnZLTFNSTG1KdGxWN2RYVzVydGxzUVJXMzB5LUF5VTRHcTJEU3I2d2J3N2c?oc=5"
-  source: "Sumner NewsCow"
-  published: "2026-12-23"
-  matched_keyword: "Kansas highway patrol"
-
 - title: "Wichita License Plate Surveillance Lawsuit Dismissed; Appeal Planned as Questions Extend Across Kansas - Salina Post"
   url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRFVRZ3gwX0R3M1hRa1ZnenFJcFlwSlhPMFgwSFptOVJrcl9aMXRKMmsyMVg1aE9LWUd1Zm1vRTczUEJsdXd0TlM0ZUYxbVFJMjVZc3dmVXhPb3FDVEhLZDdDOF9PcTlWNV9KRnA4Mk95aTg?oc=5"
   source: "Salina Post"
   published: "2026-12-22"
   matched_keyword: "Kansas law enforcement"
-
-- title: "Kansas City Mayor Quinton Lucas hopes new police chief will help address 911 delay 'crisis' - KCUR"
-  url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRDVESEI1ZGNQUkFzU0U4Y21SdThPQ2p2M3VvZzJiZUZ2NzJMUnhnV1ZfMVJCT2hTRXUxdGhDYlFRODJtWXVoaUp2di0wMjItZkhhLTUyb1ZGZVRDZnlqNGhhT2lwZ2VsaW1MZ0U3cl9SSjFNRUpiVFh5VU1UaHBucHlJLUMxUHhDeXpybXVIWnJBQUxZTC1xdm5nbm00S1ctVktYVnJnZUtldWR0ZEdVeWhXV1hmbVFlTy00OW5TdHdVVGdxSnFiay1WcE1GR1BQd2hBdEM5TQ?oc=5"
-  source: "KCUR"
-  published: "2026-12-22"
-  matched_keyword: "Kansas police department"
-
-- title: "KC-area nurse died while detained in Johnson County jail. Wife said death is ‘a shock’ - Kansas City Star"
-  url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcURWTjBKUTItYU1CNE91R3cwMUFjNEpzVXg4YWowRTB3enpfYzZtOS1FSERjQkgxRElZVmtadHVFTnRUMDEtRE1oTG0tNV95WWlENi1yTllFbXJqT01fUU5YZUdCZW1QTEh2S3pYb253SW8zdFlZYW03OTY3NXMxV1Fnb1lkS2Ywd0Q2MdIBjAFBVV95cUxNc2N5V0NjYS1UNS1rdGs1OTZabHd1cU9tVmo0RVdLZDhJNWFQV0JubGtramFtLTE4WmFLcjhyR25mSG5XT1JmVjBRbGMtZDRrZjVvYlZYOW0yQXNEZmRzRXdrUEVrY3NzOHAzeGhKOGszY1FPaC00QUFRQnA5X1ZLYXMyb25zQ3FSdnhKTw?oc=5"
-  source: "Kansas City Star"
-  published: "2026-12-22"
-  matched_keyword: "Kansas sheriff"
-
-- title: "Kansas man killed after car, semi crash - Great Bend Post"
-  url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE43ejZCN2Y0bkx3Qkp3d09wdG85MjZwUTlUNHFXenYyTXkzM0NuOHFrMk9nNVg3OWpiYWtPVlJPN3F4aFFiQUxDQW9kR2pVakhPNTE5eXVPLUVoOXh1RnhYdDBLamxsQlBYTUk1SjNLVGhWN0JQRjlv?oc=5"
-  source: "Great Bend Post"
-  published: "2026-12-22"
-  matched_keyword: "Kansas highway patrol"
-
-- title: "Police identify victim in deadly shooting on Armstrong Avenue in Kansas City, Kansas - KMBC"
-  url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFNnLWRVd21rTWtjbW9BWWVzQWo3cHRLTGVGOGlvbEpST3VPOHozWGEyZGpWSzljamp3d3VVYWNDMmNuYzR4eWtxTDMwSmZfa0dWSkpCc1JabWNqUnlFY1pJcUpISjUtZUoxY3A2QThfVnIyNXpXZFhpNjR3T3gzemhpbFZlNFhONzNteERlNFlnQQ?oc=5"
-  source: "KMBC"
-  published: "2026-12-22"
-  matched_keyword: "Kansas police department"
